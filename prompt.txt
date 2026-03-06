@@ -1,0 +1,22 @@
+1. Open a new Chrome window and open claude.ai
+2. In the textbox of claude.ai, put the following prompt
+
+"
+Create a static website that has the following features:
+
+%FEATURES%
+
+Make it ready to be served as publishable artifact.
+"
+
+3. Click on execute.
+4. Wait until Claude is done. This may take 3-4 Minutes.
+5. When Claude is done, click on the Dropdown-button next to the "Copy"-button.
+6. Click on "Publish artifact" and wait a bit.
+7. Click on "Publish & copy link"
+8. Use the existing tab with the url: "tinyurl.com". There is a screenshot of that website available at
+   /Users/clawbot/Desktop/tinyurl.png if you need guidance.
+   8a) In the same tab of 8, If asked, accept cookies.
+   8b) In the same tab of 8, Paste the clipboard's content to the textbox with the placeholder "Paste long URL here".
+   8c) In the same tab of 8, click on "Shorten Link".
+   8d) Take the URL from the textbox and open a new tab that opens the URL.
